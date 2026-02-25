@@ -3,7 +3,7 @@ module kucukaslan/clickhouse
 go 1.25.4
 
 require (
-	github.com/gofiber/fiber/v2 v2.52.10
+	github.com/gofiber/fiber/v2 v2.52.12
 	github.com/gofiber/swagger v1.1.1
 	github.com/redis/go-redis/v9 v9.17.0
 	github.com/swaggo/swag v1.16.6
